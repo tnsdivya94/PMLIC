@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pune-Mumbai Life Sciences Innovation Cluster Meet 2025 | FABA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #4a1a4a 0%, #1a1a4a 50%, #1a4a4a 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23ffffff;stop-opacity:0.1"/><stop offset="100%" style="stop-color:%23ffffff;stop-opacity:0"/></linearGradient></defs><circle cx="200" cy="200" r="150" fill="url(%23grad)"/><circle cx="800" cy="300" r="100" fill="url(%23grad)"/><circle cx="600" cy="700" r="120" fill="url(%23grad)"/></svg>') no-repeat center center;
+            background-size: cover;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+            padding: 80px 0;
+        }
+
+        .event-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 10px 30px;
+            display: inline-block;
+            margin-bottom: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ffffff, #ffeb3b, #4caf50);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3)); }
+            to { filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.6)); }
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        .hero-date {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffeb3b;
+            margin-bottom: 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+            color: white;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .success-banner {
+            background: linear-gradient(45deg, #4caf50, #8bc34a);
+            padding: 60px 0;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .success-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .success-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .success-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .highlights-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .highlight-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e9ecef;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .play-button {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .play-button:hover {
+            transform: scale(1.1);
+            background: white;
+        }
+
+        .play-icon {
+            width: 0;
+            height: 0;
+            border-left: 25px solid #333;
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            margin-left: 5px;
+        }
+
+        .card-content {
+            padding: 30px;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .card-description {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+
+        .speakers-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+        }
+
+        .speakers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .speaker-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .speaker-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .speaker-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .speaker-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaker-title {
+            font-size: 1rem;
+            opacity: 0.8;
+            margin-bottom: 15px;
+        }
+
+        .speaker-org {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        .impact-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .impact-card {
+            text-align: center;
+            padding: 40px 30px;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+            border: 1px solid #dee2e6;
+            transition: all 0.3s ease;
+        }
+
+        .impact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .impact-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .impact-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .sponsorship-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .sponsor-tiers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .sponsor-tier {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .sponsor-tier:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .tier-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .tier-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffeb3b;
+            margin-bottom: 20px;
+        }
+
+        .tier-features {
+            list-style: none;
+            text-align: left;
+        }
+
+        .tier-features li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .tier-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4caf50;
+            font-weight: bold;
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 15px;
+            color: #ecf0f1;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            line-height: 1.6;
+        }
+
+        .footer-section a:hover {
+            color: #3498db;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .success-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="event-badge">3rd Annual Edition </div>
+                <h1 class="hero-title">Pune-Mumbai Life Sciences Innovation Cluster Meet</h1>
+                <p class="hero-subtitle">Connecting Academia, Industry & Government for Biotechnology Excellence</p>
+                <p class="hero-date">August 23, 2025 | DY Patil International University, Pune</p>
+                
+                <div class="cta-buttons">
+                    <a href="#register" class="btn btn-primary">Register Now</a>
+                    <a href="#sponsorship" class="btn btn-secondary">Partner With Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Banner -->
+    <section class="success-banner">
+        <div class="container">
+            <h2 class="success-title">Building on 2 Years of Proven Success</h2>
+            <p>Join India's premier life sciences innovation platform that has consistently delivered meaningful impact</p>
+            
+            <div class="success-stats">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Distinguished Participants</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Industry Leaders</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Government Officials</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">International Speakers</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Partnerships Facilitated</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Countries Represented</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Highlights -->
+    <section class="highlights-section">
+        <div class="container">
+            <h2 class="section-title">2024 Event Highlights & Impact</h2>
+            <p class="section-subtitle">Experience the moments that defined last year's groundbreaking summit and see why industry leaders continue to invest in our platform</p>
+            
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="video-container" onclick="playVideo('keynote')">
+                        <div class="play-button">
+                            <div class="play-icon"></div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Opening Keynote: Dr. Soumya Swaminathan</h3>
+                        <p class="card-description">Former Chief Scientist, WHO, delivered a transformative keynote on global health innovation and India's emerging role in biotechnology leadership.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="video-container" onclick="playVideo('panel')">
+                        <div class="play-button">
+                            <div class="play-icon"></div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CEO Panel: Innovation Ecosystem</h3>
+                        <p class="card-description">Industry titans discussed breakthrough strategies</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="video-container" onclick="playVideo('awards')">
+                        <div class="play-button">
+                            <div class="play-icon"></div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Award Ceremony Highlights</h3>
+                        <p class="card-description">Celebrated rising stars including Dr. Rahul Purwar and breakthrough innovations that received FABA Excellence Award.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="video-container" onclick="playVideo('networking')">
+                        <div class="play-button">
+                            <div class="play-icon"></div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Global Collaboration Summit</h3>
+                        <p class="card-description">International delegates from 12 countries established 8 bilateral research agreements</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Distinguished Speakers from 2024 -->
+    <section class="speakers-section">
+        <div class="container">
+            <h2 class="section-title">2024's Distinguished Speakers</h2>
+            <p class="section-subtitle">Industry leaders who shaped conversations and drove meaningful outcomes</p>
+            
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <div class="speaker-image">SS</div>
+                    <h3 class="speaker-name">Dr. Soumya Swaminathan</h3>
+                    <p class="speaker-title">Former Chief Scientist</p>
+                    <p class="speaker-org">World Health Organization</p>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">RP</div>
+                    <h3 class="speaker-name">Dr. Rahul Purwar</h3>
+                    <p class="speaker-title">Professor</p>
+                    <p class="speaker-org">IIT Bombay</p>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">RG</div>
+                    <h3 class="speaker-name">Dr. D Balasubramanian</h3>
+                    <p class="speaker-title">Director of Research</p>
+                    <p class="speaker-org">LV Prasad Eye Institute</p>
+                </div>
+                
+                <div class="speaker-card">
+                    <div class="speaker-image">KS</div>
+                    <h3 class="speaker-name">Dr. Anand Kumat</h3>
+                    <p class="speaker-title">Managing Director</p>
+                    <p class="speaker-org">Indian Immunologicals Limited</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Previous Events Success Stories -->
+    <section class="previous-events-section">
+        <div class="container">
+            <h2 class="section-title">Three Years of Proven Impact</h2>
+            <p class="section-subtitle">Experience the documented success stories and measurable outcomes that make our platform the premier choice for life sciences stakeholders across India and internationally</p>
+    </section>
+    
+    <!-- Measurable Impact -->
+    <section class="impact-section">
+    <div class="container">
+        <h2 class="section-title">Why Partner With Us?</h2>
+        <p class="section-subtitle">Join a network of industry leaders, innovators, and academic pioneers to drive the future of biotechnology together.</p>
+        <ul style="list-style: disc; padding-left: 20px; color: #2c3e50;">
+            <li>High-value networking with global and national leaders</li>
+            <li>Visibility among top-tier institutions and investors</li>
+            <li>Access to early-stage innovations and startup ecosystem</li>
+        </ul>
+    </div>
+</section>
+
+
+    <!-- Sponsorship Packages -->
+    <section class="sponsorship-section" id="sponsorship">
+        <div class="container">
+            <h2 class="section-title">2025 Partnership Opportunities</h2>
+            <p class="section-subtitle">Join industry leaders who understand the value of strategic investment in India's biotechnology future</p>
+            
+            <div class="sponsor-tiers">
+                <div class="sponsor-tier">
+                    <h3 class="tier-name">Platinum Partner</h3>
+                    <div class="tier-price">₹5 Lakhs</div>
+                    <ul class="tier-features">
+                        <li>Prime branding across all materials</li>
+                        <li>10 complimentary registrations</li>
+                        <li>Dedicated exhibition stall</li>
+                        <li>Speaking opportunity</li>
+                        <li>VIP networking access</li>
+                        <li>Post-event lead sharing</li>
+                        <li>Year-round partnership benefits</li>
+                    </ul>
+                </div>
+                
+                <div class="sponsor-tier">
+                    <h3 class="tier-name">Gold Partner</h3>
+                    <div class="tier-price">₹4 Lakhs</div>
+                    <ul class="tier-features">
+                        <li>Prominent logo placement</li>
+                        <li>5 complimentary registrations</li>
+                        <li>Exhibition stall included</li>
+                        <li>Social media promotion</li>
+                        <li>Networking session access</li>
+                        <li>Event booklet inclusion</li>
+                    </ul>
+                </div>
+                
+                <div class="sponsor-tier">
+                    <h3 class="tier-name">Silver Partner</h3>
+                    <div class="tier-price">₹3 Lakhs</div>
+                    <ul class="tier-features">
+                        <li>Logo in event materials</li>
+                        <li>3 complimentary registrations</li>
+                        <li>Digital platform promotion</li>
+                        <li>Social media mentions</li>
+                        <li>Networking opportunities</li>
+                    </ul>
+                </div>
+                
+                <div class="sponsor-tier">
+                    <h3 class="tier-name">Institutional Partner</h3>
+                    <div class="tier-price">₹1 Lakh</div>
+                    <ul class="tier-features">
+                        <li>Logo recognition</li>
+                        <li>2 complimentary registrations</li>
+                        <li>Event acknowledgment</li>
+                        <li>Student innovation showcase</li>
+                        <li>Networking access</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="margin-top: 50px;">
+                <a href="#contact" class="btn btn-primary" style="font-size: 18px; padding: 20px 40px;">Secure Your Partnership</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Event Details</h3>
+                    <p>August 23, 2025<br>
+                    DY Patil International University<br>
+                    Akurdi, Pune, Maharashtra</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact FABA</h3>
+                    <p>Vindya-C4, II Floor, CIE<br>
+                    IIIT Hyderabad, Gachibowli<br>
+                    Hyderabad 500 032, Telangana<br>
+                    <a href="tel:+917989957263">+91 7989957263</a><br>
+                    <a href="mailto:info@biofaba.org.in">info@biofaba.org.in</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#register">Registration</a><br>
+                    <a href="#sponsorship">Sponsorship</a><br>
+                    <a href="#speakers">Speakers</a><br>
+                    <a href="#agenda">Event Agenda</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Updates</h3>
+                    <p>Stay connected for the latest announcements and exclusive sponsor benefits.</p>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #34495e; padding-top: 20px; margin-top: 20px
